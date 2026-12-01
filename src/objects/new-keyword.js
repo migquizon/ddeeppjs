@@ -10,5 +10,3 @@ var newEmptyObject = new ask("What is 'new' doing here?");
 // 2. Link that object to another object
 // 3. Call function with this set to the new object
 // 4. If function does not return an object assume return of this
-// 
-// 
